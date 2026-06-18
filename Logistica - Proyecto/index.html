@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestión de Compras | MVP ERP</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="login" class="login-screen">
+      <section class="login-panel">
+        <div>
+          <p class="eyebrow">Sistema Web de Gestión Logística</p>
+          <h1>Gestión de Compras</h1>
+          <p class="muted">MVP navegable para requerimientos, aprobaciones, stock, compras, contratos, recepción, entregas y auditoría.</p>
+        </div>
+
+        <form id="loginForm" class="stack">
+          <label>
+            Rol de acceso
+            <select id="roleSelect"></select>
+          </label>
+          <label>
+            Usuario
+            <input id="userName" value="Patricia Ramos" autocomplete="name" />
+          </label>
+          <button class="primary" type="submit">Ingresar al sistema</button>
+        </form>
+      </section>
+    </div>
+
+    <div id="app" class="app-shell hidden">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">GC</span>
+          <div>
+            <strong>Compras ERP</strong>
+            <small>MVP Institucional</small>
+          </div>
+        </div>
+        <nav id="nav"></nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <button id="menuToggle" class="icon-button" type="button" aria-label="Abrir menú">☰</button>
+          <div>
+            <h2 id="viewTitle">Dashboard</h2>
+            <p id="viewSubtitle">Resumen operativo del proceso de compras</p>
+          </div>
+          <div class="session">
+            <span id="sessionRole" class="chip"></span>
+            <button id="logoutBtn" class="ghost" type="button">Salir</button>
+          </div>
+        </header>
+
+        <section id="alerts" class="alerts"></section>
+        <section id="content" class="content"></section>
+      </main>
+    </div>
+
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <header>
+          <h3 id="modalTitle"></h3>
+          <button id="modalClose" class="icon-button" type="button" aria-label="Cerrar">×</button>
+        </header>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
